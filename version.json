@@ -1,6 +1,6 @@
 {
-    "version":  "1.23.7",
-    "notes":  "V1.23.7（20261130）",
-    "url":  "https://gh-proxy.com/https://github.com/yinmo98/cass-bdcq-tool-update/releases/download/v1.23.7/CASS_Update_V1.23.7.zip",
-    "sha256":  "11760174A566AA293977970CEA75E5B5342665D2CC0B38B7092DD412E0A6A605"
+    "version":  "1.24.0",
+    "notes":  "V1.24.0（20261222）农设打印资料、现状图三调选择、地类范围txt等",
+    "url":  "https://gh-proxy.com/https://github.com/yinmo98/cass-bdcq-tool-update/releases/download/v1.24.0/CASS_Update_V1.24.0.zip",
+    "sha256":  "5152126E8A49EE2112844CEE26A1AE97BBE410417C3D42A719B3749877909493"
 }
