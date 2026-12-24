@@ -1,6 +1,6 @@
 {
-    "version":  "1.25.0",
-    "notes":  "V1.25.0（20261224）新增房改房调查表模板（调查类型选择，只显示要填信息，只生成房改房调查表）",
-    "url":  "https://gh-proxy.com/https://github.com/yinmo98/cass-bdcq-tool-update/releases/download/v1.25.0/CASS_Update_V1.25.0.zip",
-    "sha256":  "33B64C20F24B5C12634145393C44EFFC0FC7E811D142A6ECF2EAEF24A5573441"
+    "version":  "1.25.1",
+    "notes":  "V1.25.1（20261224）房改房调查表输出文件名保持 地籍调查表(房屋).docx",
+    "url":  "https://gh-proxy.com/https://github.com/yinmo98/cass-bdcq-tool-update/releases/download/v1.25.1/CASS_Update_V1.25.1.zip",
+    "sha256":  "D4A5E642F9928D67D3FF1CD93F96D45B85305A93195C0A58A26AEBB5E740824C"
 }
