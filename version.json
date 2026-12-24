@@ -1,6 +1,6 @@
 {
-    "version":  "1.25.1",
-    "notes":  "V1.25.1（20261224）房改房调查表输出文件名保持 地籍调查表(房屋).docx",
-    "url":  "https://gh-proxy.com/https://github.com/yinmo98/cass-bdcq-tool-update/releases/download/v1.25.1/CASS_Update_V1.25.1.zip",
-    "sha256":  "D4A5E642F9928D67D3FF1CD93F96D45B85305A93195C0A58A26AEBB5E740824C"
+    "version":  "1.25.2",
+    "notes":  "V1.25.2（20261224）房改房模式：房屋结构默认混合结构、墙体归属默认共有墙",
+    "url":  "https://gh-proxy.com/https://github.com/yinmo98/cass-bdcq-tool-update/releases/download/v1.25.2/CASS_Update_V1.25.2.zip",
+    "sha256":  "45C4E16776057AE3C8A33B96E28F93D90973DF72FC59456BED8D141CFA6A0D0E"
 }
