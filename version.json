@@ -1,6 +1,6 @@
 {
-    "version":  "1.25.3",
-    "notes":  "V1.25.3（20261224）修复农设可调整果园/可调整养殖坑塘被误归入建设用地",
-    "url":  "https://gh-proxy.com/https://github.com/yinmo98/cass-bdcq-tool-update/releases/download/v1.25.3/CASS_Update_V1.25.3.zip",
-    "sha256":  "8D709194FBC030D733ABAE0E48D15B3BC157C1DE9F81A883BEB296FD85011DD2"
+    "version":  "1.25.4",
+    "notes":  "V1.25.4（20261224）农设回读按钮移到顶部输出目录行",
+    "url":  "https://gh-proxy.com/https://github.com/yinmo98/cass-bdcq-tool-update/releases/download/v1.25.4/CASS_Update_V1.25.4.zip",
+    "sha256":  "D15E11FCF0A37EC6F907CFC853326404A3DD122D65AC1EFDF767810EBCFA2A8A"
 }
